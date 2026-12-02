@@ -184,9 +184,9 @@ Talks:
 
 Blog posts:
 
-* [ReaderT design pattern](https://www.fpcomplete.com/blog/2017/06/readert-design-pattern/) by Michael Snoyman.
+* [ReaderT design pattern](https://jappeace-sloth.github.io/fpcomplete-haskell-posts/blog/readert-design-pattern/) by Michael Snoyman.
 
-* [Exceptions Best Practices](https://www.fpcomplete.com/blog/2016/11/exceptions-best-practices-haskell/) by Michael Snoyman.
+* [Exceptions Best Practices](https://jappeace-sloth.github.io/fpcomplete-haskell-posts/blog/exceptions-best-practices-haskell/) by Michael Snoyman.
 
 ----------------------------------------
 
